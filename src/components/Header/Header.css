@@ -1,0 +1,16 @@
+.header{
+    width:100%;
+    padding:20px;
+    text-align:center;
+    color:#fff;
+}
+
+.header h2{
+    font-size:32px;
+    margin-bottom:5px;
+}
+
+.header p{
+    font-size:16px;
+    opacity:.9;
+}

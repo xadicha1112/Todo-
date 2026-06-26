@@ -1,0 +1,84 @@
+.todo-box{
+     width: 500px;
+     margin: 0 auto;
+    background:#fff;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.todo-box h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.input-box input{
+    flex:1;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    background:#f2f2f2;
+    font-size:16px;
+}
+
+.input-box button{
+    padding:14px 22px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(135deg,#6C63FF,#8E44AD);
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.input-box button:hover{
+    transform:scale(1.05);
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f7f7f7;
+    padding:12px 15px;
+    border-radius:12px;
+    margin-top:12px;
+}
+
+.task-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.done{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.actions button{
+    border:none;
+    background:none;
+    cursor:pointer;
+    font-size:20px;
+    margin-left:10px;
+}
+
+.info{
+    margin-top:20px;
+    text-align:center;
+    color:#666;
+}
