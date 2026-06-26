@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import "./Todo.css";
 
 const Todo = () => {
@@ -12,9 +12,13 @@ const Todo = () => {
     setText("");
   };
 
+  const deleteTodo = (index) => {
+    setTodos(todos.filter((_, i) => i !== index));
+  };
+
   return (
     <div className="todo-box">
-      <h1>Todo list</h1>
+      <h1>Todo List</h1>
 
       <div className="input-box">
         <input
@@ -31,7 +35,14 @@ const Todo = () => {
         {todos.length === 0 ? (
           <p>Hozircha vazifalar yo'q...</p>
         ) : (
-          todos.map((item, index) => <li key={index}>{item}</li>)
+          todos.map((item, index) => (
+            <li key={index}>
+              {item}
+              <button onClick={() => deleteTodo(index)}>
+                O'chirish
+              </button>
+            </li>
+          ))
         )}
       </ul>
     </div>

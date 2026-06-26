@@ -1,84 +1,92 @@
-.todo-box{
-     width: 500px;
-     margin: 0 auto;
-    background:#fff;
-    padding:30px;
-    border-radius:25px;
-    box-shadow:0 10px 30px rgba(0,0,0,.2);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.todo-box h1{
-    text-align:center;
-    margin-bottom:25px;
-    color:#333;
+body {
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
 }
 
-.input-box{
-    display:flex;
-    gap:10px;
-    margin-bottom:20px;
+.todo-box {
+  width: 450px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
 }
 
-.input-box input{
-    flex:1;
-    padding:14px;
-    border:none;
-    outline:none;
-    border-radius:15px;
-    background:#f2f2f2;
-    font-size:16px;
+.todo-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
 }
 
-.input-box button{
-    padding:14px 22px;
-    border:none;
-    border-radius:15px;
-    background:linear-gradient(135deg,#6C63FF,#8E44AD);
-    color:white;
-    cursor:pointer;
-    font-size:16px;
-    transition:.3s;
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
 }
 
-.input-box button:hover{
-    transform:scale(1.05);
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
 }
 
-ul{
-    list-style:none;
+.input-box input:focus {
+  border-color: royalblue;
 }
 
-li{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background:#f7f7f7;
-    padding:12px 15px;
-    border-radius:12px;
-    margin-top:12px;
+.input-box button {
+  padding: 10px 15px;
+  border: none;
+  background: royalblue;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.task-left{
-    display:flex;
-    align-items:center;
-    gap:10px;
+.input-box button:hover {
+  background: #1d4ed8;
 }
 
-.done{
-    text-decoration:line-through;
-    color:gray;
+.todo-box ul {
+  list-style: none;
+  padding: 0;
 }
 
-.actions button{
-    border:none;
-    background:none;
-    cursor:pointer;
-    font-size:20px;
-    margin-left:10px;
+.todo-box li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
 }
 
-.info{
-    margin-top:20px;
-    text-align:center;
-    color:#666;
+.todo-box li button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todo-box li button:hover {
+  background: darkred;
+}
+
+.todo-box p {
+  text-align: center;
+  color: gray;
+  margin-top: 20px;
 }
